@@ -1,0 +1,64 @@
+.custom-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  width: fit-content;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.custom-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 140px;
+  padding: 14px 20px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.custom-tabs button:hover {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.custom-tabs .active-tab {
+  background: #2563eb;
+  color: white;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .custom-tabs {
+    width: 100%;
+    gap: 4px;
+  }
+
+  .custom-tabs button {
+    flex: 1;
+    min-width: unset;
+    padding: 10px 8px;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  /* Hide label text, show only icon on very small screens */
+  @media (max-width: 360px) {
+    .custom-tabs button span:last-child {
+      display: none;
+    }
+  }
+}
